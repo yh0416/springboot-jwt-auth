@@ -1,0 +1,7 @@
+server:
+  port: 8080
+
+jwt:
+  secret: mySecretKeyForJwtAuthenticationMustBeAtLeast32Characters
+  expiration: 86400000
+
